@@ -1,0 +1,6 @@
+*.xcodeproj
+build/
+SpotiWebLite/Info.plist
+xcodebuild.log
+.DS_Store
+engine/
